@@ -21,6 +21,8 @@ class Hgit < Formula
   depends_on "python@3"
   depends_on "qemu"
 
+  conflicts_with "hgit-native", because: "both install an \`hgit\` binary"
+
   def install
     libexec.install Dir["*"]
     (bin/"hgit").write <<~SH
