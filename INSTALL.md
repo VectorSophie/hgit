@@ -11,8 +11,9 @@ verified sequence (it's not a plain `#include` — that fails for a file
 this size; `experiments/87-bundle-install/` has the full story).
 
 > Want hgit on Windows, macOS or Linux **without** TempleOS? See the native port,
-> [hgit-native](https://github.com/VectorSophie/hgit-native) (in development, not
-> yet installable). This document covers the TempleOS version.
+> [hgit-native](https://github.com/VectorSophie/hgit-native) (released:
+> `brew install VectorSophie/hgit/hgit-native`, `choco install hgit-native`, or
+> a release archive). This document covers the TempleOS version.
 
 ## Fastest path: the pre-built bundle
 
@@ -133,6 +134,9 @@ itself is the TempleOS disk image:
 - **apt/dpkg (Debian/Ubuntu)**: `sudo apt install ./hgit_<version>_all.deb`
   (from the release page), then run `hgit`.
 - **Homebrew**: `brew install VectorSophie/hgit/hgit` (tap: `VectorSophie/homebrew-hgit`).
+  The same tap also has `hgit-native` (the Go port, no VM). Both formulas
+  install a command named `hgit`, so they conflict: install one or the other
+  (`brew unlink` one to switch).
 - **Chocolatey**: `packaging/chocolatey/` holds the package sources
   (`choco pack`, then `choco install hgit -s .`); not yet published to the
   community feed.

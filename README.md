@@ -31,8 +31,10 @@
 
 > **Native port:** hgit also runs as a normal executable on Windows, macOS and
 > Linux, with no TempleOS or VM: [hgit-native](https://github.com/VectorSophie/hgit-native)
-> (in development). It shares this project's `.hgs` format and is tested
-> against golden fixtures generated here (`fixtures/`, tag `contract-1.8.9`).
+> (released; **most users who just want hgit on their own machine want
+> hgit-native**). It shares this project's `.hgs` format and is tested
+> against golden fixtures generated here (`fixtures/` for 1.9, and
+> `fixtures-1.8.9/`, tag `contract-1.8.9`, for the pre-1.9 format).
 > This repository is feature-frozen apart from that contract.
 
 M0 through M4 of the milestone plan are complete and independently
